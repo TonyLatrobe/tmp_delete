@@ -35,7 +35,7 @@ pipeline {
     }
     post {
         success {
-            echo 'Pipeline completed successfully!'
+            echo 'Feature 1: Pipeline completed successfully!'
         }
         failure {
             echo 'Pipeline failed.'
